@@ -1,0 +1,5 @@
+{
+  "name": "翻译管理后台",
+  "description": "A comprehensive backend management system for an AI-powered translation tool. Features include usage analytics, translation logs, glossary management, and a live AI translation playground powered by Google Gemini.",
+  "requestFramePermissions": []
+}
